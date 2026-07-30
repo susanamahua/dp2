@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Featured — The World cup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    .feature-wrapper { padding: 4rem 0; }
+    .feature-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+    .feature-video { width: 100%; border-radius: 6px; overflow: hidden; }
+    .feature-content { padding: 2rem; }
+    .feature-title { font-size: 2rem; margin-bottom: 1rem; }
+    .feature-excerpt { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
+    .back-link { margin-top: 1.5rem; }
+    @media (max-width: 900px) {
+      .feature-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding feature-wrapper">
+    <div class="container">
+      <div class="back-link" style="margin-bottom: 1.5rem;">
+        <a href="index.html" class="btn btn-outline">Back to Home</a>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-video" style="min-height: 320px; display:flex; align-items:center; justify-content:center; background: var(--color-bg-secondary); color: var(--color-text-secondary); text-align:center; padding: 2rem;">
+          <video width="100%" height="auto" controls autoplay muted playsinline>
+            <source src="featured-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="feature-content">
+          <div class="publication-logo">The World cup Barn</div>
+          <h1 class="feature-title">The world cup</h1>
+          <p class="feature-excerpt">The FIFA World Cup is the world's biggest international football tournament, bringing together the best national teams every four years to compete for the most prestigious trophy in the sport. It showcases thrilling matches, legendary players, and unforgettable moments that unite millions of fans around the world.</p>
+          <div class="featured-meta">
+            <div class="featured-meta-item">
+              <strong>Role</strong>
+              <span>Analyst</span>
+            </div>
+            <div class="featured-meta-item">
+              <strong>Impact</strong>
+              <span>Game analysis</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div class="footer-content">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+          <div>&copy; <strong>D.OTIENO</strong></div>
+          <div>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

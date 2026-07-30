@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sport Commentary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    .commentary-wrapper { padding: 4rem 0; }
+    .commentary-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+    .commentary-video { width: 100%; border-radius: 6px; overflow: hidden; }
+    .commentary-content { padding: 2rem; }
+    .commentary-title { font-size: 2rem; margin-bottom: 1rem; }
+    .commentary-excerpt { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
+    .commentary-meta { display: flex; gap: 2rem; margin-bottom: 1.5rem; }
+    .commentary-meta-item strong { display: block; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 1px; margin-bottom: 0.5rem; }
+    .back-link { margin-top: 1.5rem; }
+    @media (max-width: 900px) {
+      .commentary-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding commentary-wrapper">
+    <div class="container">
+      <div class="commentary-card">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="wcf1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Sport Commentary</div>
+          <h1 class="commentary-title">Live Commentary Segment</h1>
+          <p class="commentary-excerpt">An engaging sports commentary piece capturing the energy of the match with expert analysis and audience interaction.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Video Commentary</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Role</strong>
+              <span>Commentator</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="barca.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Extended Commentary</div>
+          <h1 class="commentary-title">Match Day Recap</h1>
+          <p class="commentary-excerpt">A second commentary video highlighting additional features, audience reactions, and post-match insights.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Recap Video</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Short Form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="come.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Commentary Extended</div>
+          <h1 class="commentary-title">Final Match Highlights</h1>
+          <p class="commentary-excerpt">A third commentary piece featuring final match highlights and closing analysis from the broadcast.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Highlights</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Short Form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="commentary-card" style="margin-top: 2rem;">
+        <div>
+          <video class="commentary-video" controls autoplay muted playsinline>
+            <source src="alc2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="commentary-content">
+          <div class="publication-logo">Alternate Commentary</div>
+          <h1 class="commentary-title">Bonus Match Analysis</h1>
+          <p class="commentary-excerpt">An additional commentary piece for the same page, offering another perspective on the game.</p>
+          <div class="commentary-meta">
+            <div class="commentary-meta-item">
+              <strong>Format</strong>
+              <span>Video Commentary</span>
+            </div>
+            <div class="commentary-meta-item">
+              <strong>Length</strong>
+              <span>Extended</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+        <div>&copy; <strong>D.OTIENO</strong></div>
+        <div>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

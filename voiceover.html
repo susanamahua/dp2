@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voiceover Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    .voiceover-wrapper { padding: 4rem 0; }
+    .voiceover-intro { max-width: 760px; margin: 0 auto 3rem; text-align: center; }
+    .voice-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; margin-bottom: 2rem; }
+    .voice-card:last-child { margin-bottom: 0; }
+    .voice-video { width: 100%; border-radius: 6px; overflow: hidden; }
+    .voice-content { padding: 2rem; }
+    .voice-title { font-size: 2rem; margin-bottom: 1rem; }
+    .voice-excerpt { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
+    .voice-meta { display: flex; gap: 2rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .voice-meta-item strong { display: block; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 1px; margin-bottom: 0.5rem; }
+    .back-link { margin-top: 1.5rem; }
+    @media (max-width: 900px) {
+      .voice-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding voiceover-wrapper">
+    <div class="container">
+      <div class="voiceover-intro">
+        <p class="section-subtitle">Voiceover Portfolio</p>
+        <h1 class="section-title">Broadcast-ready audio  with a strong narrative voice.</h1>
+        <p>Listen to three professional voiceover samples showcasing delivery, tone, and clarity for commercial, documentary, and storytelling projects.</p>
+      </div>
+
+      <div class="voice-card">
+        <div>
+          <video class="voice-video" controls playsinline>
+            <source src="voice 1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="voice-content">
+          <div class="publication-logo">Voiceover 1</div>
+          <h2 class="voice-title">commercial read</h2>
+          <p class="voice-excerpt">A polished narrative voiceover sample demonstrating cadence, pacing, and an engaging tone for storytelling projects.</p>
+          <div class="voice-meta">
+            <div class="voice-meta-item">
+              <strong>Style</strong>
+              <span>Advert</span>
+            </div>
+            <div class="voice-meta-item">
+              <strong>Length</strong>
+              <span>Short-form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="voice-card">
+        <div>
+          <video class="voice-video" controls playsinline>
+            <source src="voice 2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="voice-content">
+          <div class="publication-logo">Voiceover 2</div>
+          <h2 class="voice-title">Narration Read</h2>
+          <p class="voice-excerpt">A confident commercial-style voiceover demo highlighting clarity, presence, and audience-focused delivery.</p>
+          <div class="voice-meta">
+            <div class="voice-meta-item">
+              <strong>Style</strong>
+              <span>Narration</span>
+            </div>
+            <div class="voice-meta-item">
+              <strong>Length</strong>
+              <span>Short-form</span>
+            </div>
+          </div>
+          <div class="back-link">
+            <a href="index.html" class="btn btn-outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="voice-card">
+        <div>
+          <video class="voice-video" controls playsinline>
+            <source src="voice 3.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="voice-content">
+          <div class="publication-logo">Voiceover 3</div>
+          <h2 class="voice-title">Commercial </h2>
+          <p class="voice-excerpt">A concise, engaging narration sample showcasing clarity and expressive pacing for multimedia projects.</p>
+          <div class="voice-meta">
+            <div class="voice-meta-item">
+              <strong>Style</strong>
+              <span>Advert</span>
+            </div>
+            </div>
+            <div class="voice-meta-item">
+              <strong>Length</strong>
+              <span>Short-video</span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+        <div>&copy; <strong>D.OTIENO</strong></div>
+        <div>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

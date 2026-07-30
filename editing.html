@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Editing Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    .editing-wrapper { padding: 4rem 0; }
+    .editing-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+    .editing-video { width: 100%; border-radius: 6px; overflow: hidden; }
+    .editing-content { padding: 2rem; }
+    .editing-title { font-size: 2rem; margin-bottom: 1rem; }
+    .editing-excerpt { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
+    .editing-meta { display: flex; gap: 2rem; margin-bottom: 1.5rem; }
+    .editing-meta-item strong { display: block; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 1px; margin-bottom: 0.5rem; }
+    @media (max-width: 900px) {
+      .editing-card { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding editing-wrapper">
+    <div class="container">
+      <div class="page-header fade-in" style="max-width: 760px; margin-bottom: 3rem;">
+        <span class="section-subtitle" style="text-transform: uppercase; letter-spacing: 1px; color: var(--color-accent);">Editing Portfolio</span>
+        <h1 class="section-title" style="text-align: left; margin-top: 1rem;">Professional Editing Work for Narrative and Sports Media</h1>
+        <p class="section-subtitle" style="text-align: left; margin-top: 1rem; color: var(--color-text-secondary);">Explore my editing demos—each clip highlights storytelling flow, visual rhythm, and the polished finish that makes broadcast content stand out.</p>
+      </div>
+
+      <div class="editing-grid" style="display: grid; gap: 2rem;">
+        <article class="editing-card fade-in" style="grid-template-columns: 1fr 1fr;">
+          <div>
+            <video class="editing-video" controls playsinline>
+              <source src="edit.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="editing-content">
+            <div class="publication-logo">Editing Demo</div>
+            <h2 class="editing-title">Fast-Paced Sports Edit</h2>
+            <p class="editing-excerpt">A dynamic cut that emphasizes momentum, highlights, and clear visual storytelling for sports coverage.</p>
+            <div class="editing-meta">
+              <div class="editing-meta-item">
+                <strong>Skill</strong>
+                <span>Sports Editing</span>
+              </div>
+              <div class="editing-meta-item">
+                <strong>Style</strong>
+                <span>Rhythm & Energy</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="editing-card fade-in" style="grid-template-columns: 1fr 1fr;">
+          <div>
+            <video class="editing-video" controls playsinline>
+              <source src="edit (2).mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="editing-content">
+            <div class="publication-logo">Editing Demo</div>
+            <h2 class="editing-title">Narrative Storytelling Cut</h2>
+            <p class="editing-excerpt">A polished edit designed to keep audiences engaged with strong pacing and storytelling structure.</p>
+            <div class="editing-meta">
+              <div class="editing-meta-item">
+                <strong>Skill</strong>
+                <span>Story Editing</span>
+              </div>
+              <div class="editing-meta-item">
+                <strong>Focus</strong>
+                <span>Clarity & Flow</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="editing-card fade-in" style="grid-template-columns: 1fr 1fr;">
+          <div>
+            <video class="editing-video" controls playsinline>
+              <source src="edit 2.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="editing-content">
+            <div class="publication-logo">Editing Demo</div>
+            <h2 class="editing-title">Broadcast-Ready Final Cut</h2>
+            <p class="editing-excerpt">A final polish edit that balances audio, motion, and visual storytelling for professional broadcast delivery.</p>
+            <div class="editing-meta">
+              <div class="editing-meta-item">
+                <strong>Skill</strong>
+                <span>Final Cut</span>
+              </div>
+              <div class="editing-meta-item">
+                <strong>Impact</strong>
+                <span>Professional Finish</span>
+              </div>
+            </div>
+            <div class="back-link">
+              <a href="index.html" class="btn btn-outline">Back to Home</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem 0;">
+        <div>&copy; <strong>D.OTIENO</strong></div>
+        <div>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

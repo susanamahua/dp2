@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sports Videos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Small page-specific tweaks */
+    body { background: var(--color-bg-primary); color: var(--color-text-primary); }
+    .videos-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(300px,1fr)); gap: 2rem; }
+    .video-card { background: #0f0f0f; border-radius: 6px; overflow: hidden; }
+    .video-card .card-content { padding: 1rem; }
+    .video-card h3 { margin: 0 0 0.5rem; font-size: 1.125rem; }
+    .page-hero { padding: 3rem 0 1rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">D.<span>OTIENO</span></a>
+      <nav class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#featured">Featured</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section-padding">
+    <div class="container">
+      <div class="page-hero">
+        <h1 class="section-title">Sports presenter — Videos</h1>
+        <p class="section-subtitle">Watch selected segments from live shows and field reports.</p>
+      </div>
+
+      <div class="videos-grid">
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="al-shifa.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>Match Highlights — Al Shifa</h3>
+            <p class="card-excerpt">Key moments and analysis from the match.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="al.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>Post-match Analysis</h3>
+            <p class="card-excerpt">In-depth commentary and interviews.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="shifa.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>Field Report</h3>
+            <p class="card-excerpt">On-the-ground reporting and fan reactions.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="bahari2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>The World Cup Feature</h3>
+            <p class="card-excerpt">A highlight reel and feature report from the World Cup coverage.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="bahari1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>Bahari Feature Part 1</h3>
+            <p class="card-excerpt">First segment of the Bahari sports series, with compelling field coverage.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card video-card">
+          <video controls class="card-img card-img-full">
+            <source src="bahari3.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="card-content">
+            <h3>Bahari Feature Part 2</h3>
+            <p class="card-excerpt">Second chapter of the Bahari series, focusing on match day atmosphere and analysis.</p>
+          </div>
+        </article>
+
+        <
+          </video>
+          <div class="card-content">
+            
+            
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;">
+        <div>&copy; <strong>D.OTIENO</strong></div>
+        <div><a href="index.html" class="btn btn-outline">Back Home</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
