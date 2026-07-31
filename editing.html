@@ -12,14 +12,27 @@
     body { background: var(--color-bg-primary); color: var(--color-text-primary); }
     .editing-wrapper { padding: 4rem 0; }
     .editing-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
-    .editing-video { width: 100%; border-radius: 6px; overflow: hidden; }
+    .editing-video {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #000;
+      display: block;
+    }
     .editing-content { padding: 2rem; }
     .editing-title { font-size: 2rem; margin-bottom: 1rem; }
     .editing-excerpt { color: var(--color-text-secondary); margin-bottom: 1.5rem; }
-    .editing-meta { display: flex; gap: 2rem; margin-bottom: 1.5rem; }
+    .editing-meta { display: flex; gap: 2rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
     .editing-meta-item strong { display: block; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 1px; margin-bottom: 0.5rem; }
     @media (max-width: 900px) {
-      .editing-card { grid-template-columns: 1fr; }
+      .editing-card { grid-template-columns: 1fr; gap: 1.25rem; }
+      .editing-content { padding: 0; }
+      .editing-title { font-size: 1.5rem; }
+      .editing-meta { gap: 1rem; }
     }
   </style>
 </head>
